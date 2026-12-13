@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-12T17:29:47.351148+00:00",
-  "totalJobs": 1300,
+  "lastUpdated": "2026-12-13T16:46:37.499164+00:00",
+  "totalJobs": 1304,
   "sources": [
     "Anthropic",
     "Ashby",
@@ -9,6 +9,117 @@
     "Lever"
   ],
   "jobs": [
+    {
+      "id": "le-d-fendsolutions-5043e292-b53d-4017-af0f-577195ffb9a1",
+      "company": "D Fendsolutions",
+      "position": "Senior ML & AI Engineer",
+      "location": "Raanana, Center District",
+      "locations": [
+        "Raanana, Center District"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "Behind the world’s leading cyber-takeover counter-drone technology is an extraordinary team!\nAt D-Fend Solutions, a Motorola Solutions company, subject matter experts and veterans of elite military tech and intelligence units come together to solve critical security challenges for top-tier...",
+      "applyUrl": "https://jobs.lever.co/d-fendsolutions/5043e292-b53d-4017-af0f-577195ffb9a1",
+      "source": "Lever",
+      "sourceUrl": "https://jobs.lever.co/d-fendsolutions/5043e292-b53d-4017-af0f-577195ffb9a1",
+      "postedAt": "2026-12-13T10:27:25.889000+00:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "AWS",
+        "GCP",
+        "Cursor",
+        "Copilot"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-samsara-8052685",
+      "company": "Samsara",
+      "position": "Senior Software Engineer, Agentic Customer Platform (Poland, Remote, B2B)",
+      "location": "Remote - Poland",
+      "locations": [
+        "Remote - Poland"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping...",
+      "applyUrl": "https://www.samsara.com/company/careers/roles/8052685?gh_jid=8052685",
+      "source": "Greenhouse",
+      "sourceUrl": "https://www.samsara.com/company/careers/roles/8052685?gh_jid=8052685",
+      "postedAt": "2026-12-13T07:45:00-05:00",
+      "tags": [
+        "Claude Code",
+        "Cursor",
+        "GraphQL",
+        "MCP"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-coinbase-8477646",
+      "company": "Coinbase",
+      "position": "Senior Technical Program Manager, Onboarding, Growth & Yield",
+      "location": "Remote - USA",
+      "locations": [
+        "Remote - USA"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the...",
+      "applyUrl": "https://www.coinbase.com/careers/positions/8477646?gh_jid=8477646",
+      "source": "Greenhouse",
+      "sourceUrl": "https://www.coinbase.com/careers/positions/8477646?gh_jid=8477646",
+      "postedAt": "2026-12-12T13:22:10-05:00",
+      "tags": [
+        "Claude Code",
+        "Cursor"
+      ],
+      "companyIcon": "https://coinbase.com/favicon.ico"
+    },
+    {
+      "id": "gr-coinbase-8480111",
+      "company": "Coinbase",
+      "position": "Senior Technical Program Manager, CDP & Coinbase for Agents",
+      "location": "Remote - USA",
+      "locations": [
+        "Remote - USA"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the...",
+      "applyUrl": "https://www.coinbase.com/careers/positions/8480111?gh_jid=8480111",
+      "source": "Greenhouse",
+      "sourceUrl": "https://www.coinbase.com/careers/positions/8480111?gh_jid=8480111",
+      "postedAt": "2026-12-12T13:22:08-05:00",
+      "tags": [
+        "Claude Code",
+        "Cursor"
+      ],
+      "companyIcon": "https://coinbase.com/favicon.ico"
+    },
+    {
+      "id": "gr-coinbase-8198065",
+      "company": "Coinbase",
+      "position": "Senior Technical Program Manager, Base & Wallet",
+      "location": "Remote - USA",
+      "locations": [
+        "Remote - USA"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the...",
+      "applyUrl": "https://www.coinbase.com/careers/positions/8198065?gh_jid=8198065",
+      "source": "Greenhouse",
+      "sourceUrl": "https://www.coinbase.com/careers/positions/8198065?gh_jid=8198065",
+      "postedAt": "2026-12-12T13:15:34-05:00",
+      "tags": [
+        "Claude Code",
+        "Cursor"
+      ],
+      "companyIcon": "https://coinbase.com/favicon.ico"
+    },
     {
       "id": "le-sonarsource-0598d2e0-9aba-45e0-8150-a6ec59e15930",
       "company": "Sonarsource",
@@ -61,19 +172,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-axon-7981676003",
+      "id": "gr-axon-7902820003",
       "company": "Axon",
       "position": "Senior FPGA & Firmware Engineer - SDR",
-      "location": "Scottsdale, Arizona, United States",
+      "location": "Boston, Massachusetts, United States",
       "locations": [
-        "Scottsdale, Arizona, United States"
+        "Boston, Massachusetts, United States"
       ],
       "remote": false,
       "salary": "",
       "description": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect with candor and care, seeking out...",
-      "applyUrl": "https://job-boards.greenhouse.io/axon/jobs/7981676003",
+      "applyUrl": "https://job-boards.greenhouse.io/axon/jobs/7902820003",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/axon/jobs/7981676003",
+      "sourceUrl": "https://job-boards.greenhouse.io/axon/jobs/7902820003",
       "postedAt": "2026-12-11T20:49:36-05:00",
       "tags": [
         "Claude Code",
@@ -228,19 +339,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-axon-8221356003",
+      "id": "gr-axon-8009627003",
       "company": "Axon",
       "position": "Staff Site Reliability Engineer",
-      "location": "Boston, Massachusetts, United States",
+      "location": "Seattle, Washington, United States",
       "locations": [
-        "Boston, Massachusetts, United States"
+        "Seattle, Washington, United States"
       ],
       "remote": false,
       "salary": "",
       "description": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect with candor and care, seeking out...",
-      "applyUrl": "https://job-boards.greenhouse.io/axon/jobs/8221356003",
+      "applyUrl": "https://job-boards.greenhouse.io/axon/jobs/8009627003",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/axon/jobs/8221356003",
+      "sourceUrl": "https://job-boards.greenhouse.io/axon/jobs/8009627003",
       "postedAt": "2026-12-11T20:49:36-05:00",
       "tags": [
         "Claude Code",
@@ -5144,28 +5255,6 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-dscout-4370266009",
-      "company": "Dscout",
-      "position": "Software Engineer - India",
-      "location": "Remote - India",
-      "locations": [
-        "Remote - India"
-      ],
-      "remote": true,
-      "salary": "",
-      "description": "At Dscout, we’re building the most flexible and powerful UX research platform on the market—trusted by the world’s top brands in finance (JP Morgan Chase, Intuit, Charles Schwab, PayPal), healthcare (Aya, Headspace), consumer goods (Keen, Verizon, Target, Northface), and tech (Google, Amazon,...",
-      "applyUrl": "https://job-boards.greenhouse.io/dscout/jobs/4370266009",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/dscout/jobs/4370266009",
-      "postedAt": "2026-12-09T23:49:39-05:00",
-      "tags": [
-        "Claude Code",
-        "Cursor",
-        "Copilot"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "gr-clara-5215613007",
       "company": "Clara ",
       "position": "AI-Native Engineer, New Grad (Ingeniero/a de Software AI-Native — Inicio de Carrera) - Mexico City (Hybrid)",
@@ -7299,24 +7388,28 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-celonis-7928952003",
+      "id": "gr-celonis-8173249003",
       "company": "Celonis",
       "position": "Lead Deployment Architect - AI",
-      "location": "Munich, Germany",
+      "location": "Redwood City, US, California",
       "locations": [
-        "Munich, Germany"
+        "Redwood City, US, California"
       ],
       "remote": false,
       "salary": "",
       "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into...",
-      "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/7928952003?gh_jid=7928952003",
+      "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/8173249003?gh_jid=8173249003",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/celonis/jobs/7928952003?gh_jid=7928952003",
+      "sourceUrl": "https://job-boards.greenhouse.io/celonis/jobs/8173249003?gh_jid=8173249003",
       "postedAt": "2026-12-08T06:08:05-05:00",
       "tags": [
         "Claude Code",
+        "TypeScript",
+        "JavaScript",
         "Python",
-        "Cursor"
+        "Go",
+        "Cursor",
+        "Java"
       ],
       "companyIcon": ""
     },
@@ -7751,20 +7844,21 @@
     {
       "id": "as-karta-ed66c30f-4c61-4780-b920-c586c21fff07",
       "company": "Karta",
-      "position": "Partner Lifecycle Analyst",
+      "position": "GTM Engineer, Partners",
       "location": "Miami",
       "locations": [
         "Miami"
       ],
       "remote": false,
       "salary": "",
-      "description": "Location: Miami, FL (hybrid)\n\n\nABOUT KARTA\n\nKarta (conkarta.com http://conkarta.com) is a premium, US-issued dollar charge card and membership for clients of wealth managers living outside the United States, underwritten on assets and issued without a US Social Security number. We are a Miami-based...",
+      "description": "Build the system that tells Karta's field team where to go. You turn a roster of 2,000 advisors into a live CRM that knows who refers, who doesn't yet, and what to do about each one.\n\nKarta is a premium US credit card for wealthy international clients, underwritten on assets and issued without a US...",
       "applyUrl": "https://jobs.ashbyhq.com/karta/ed66c30f-4c61-4780-b920-c586c21fff07",
       "source": "Ashby",
       "sourceUrl": "https://jobs.ashbyhq.com/karta/ed66c30f-4c61-4780-b920-c586c21fff07",
       "postedAt": "2026-12-07T23:47:30.175+00:00",
       "tags": [
-        "Claude Code"
+        "Claude Code",
+        "Python"
       ],
       "companyIcon": ""
     },
@@ -11206,19 +11300,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-samsara-7752678",
+      "id": "gr-samsara-8109358",
       "company": "Samsara",
       "position": "Staff Software Engineer, DevEx",
-      "location": "Remote - US",
+      "location": "Remote - Canada",
       "locations": [
-        "Remote - US"
+        "Remote - Canada"
       ],
       "remote": true,
       "salary": "",
       "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping...",
-      "applyUrl": "https://www.samsara.com/company/careers/roles/7752678?gh_jid=7752678",
+      "applyUrl": "https://www.samsara.com/company/careers/roles/8109358?gh_jid=8109358",
       "source": "Greenhouse",
-      "sourceUrl": "https://www.samsara.com/company/careers/roles/7752678?gh_jid=7752678",
+      "sourceUrl": "https://www.samsara.com/company/careers/roles/8109358?gh_jid=8109358",
       "postedAt": "2026-12-02T10:47:46-05:00",
       "tags": [
         "Claude Code",
@@ -12123,19 +12217,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-brex-8966308002",
+      "id": "gr-brex-8965883002",
       "company": "Brex",
       "position": "Staff Design Engineer, Design Infrastructure",
-      "location": "New York, New York, United States",
+      "location": "San Francisco, California, United States",
       "locations": [
-        "New York, New York, United States"
+        "San Francisco, California, United States"
       ],
       "remote": false,
       "salary": "$240,000 - $300,000",
       "description": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to...",
-      "applyUrl": "https://www.brex.com/careers/8966308002?gh_jid=8966308002",
+      "applyUrl": "https://www.brex.com/careers/8965883002?gh_jid=8965883002",
       "source": "Greenhouse",
-      "sourceUrl": "https://www.brex.com/careers/8966308002?gh_jid=8966308002",
+      "sourceUrl": "https://www.brex.com/careers/8965883002?gh_jid=8965883002",
       "postedAt": "2026-12-01T11:18:08-05:00",
       "tags": [
         "Claude Code",
@@ -14640,9 +14734,9 @@
       "id": "le-eleks-2f176cb9-2036-44cf-84af-c82e36e3e17e",
       "company": "Eleks",
       "position": "(sport domain), Senior iOS Developer, JR1001, JR1003, JR1024",
-      "location": "Lviv",
+      "location": "Kyiv",
       "locations": [
-        "Lviv"
+        "Kyiv"
       ],
       "remote": true,
       "salary": "",
@@ -25405,7 +25499,7 @@
         "Paris"
       ],
       "remote": false,
-      "salary": "€50K – €100K",
+      "salary": "€65K – €100K • Offers Equity • Offers Commission",
       "description": "ABOUT DUST\n\n\n\nWork is being rewritten, and the people holding the pen are the ones who actually run it.\n\n\n\nWith enterprise-grade governance, flexible model choice, and a collaborative interface for humans and agents to work together, Dust empowers AI Operators at the world’s fastest-moving...",
       "applyUrl": "https://jobs.ashbyhq.com/dust/31640a53-7c85-416b-9c95-610445a55e81",
       "source": "Ashby",
